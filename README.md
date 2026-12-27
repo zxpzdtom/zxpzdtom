@@ -59,7 +59,7 @@ I build focused, local-first tools across browser systems, native macOS, and AI-
 <!-- SHIP_LOG:START -->
 **Latest releases:** [MockKit v0.1.2](https://github.com/zxpzdtom/MockKit/releases/tag/v0.1.2) <sub>2026-09-10</sub> · [PortPilot 0.1.6](https://github.com/zxpzdtom/portpilot/releases/tag/v0.1.6) <sub>2026-07-05</sub>
 
-**Recently updated:** [TabWeave](https://github.com/zxpzdtom/tabweave) <sub>2026-12-26</sub> · [DOM AI Annotator](https://github.com/zxpzdtom/dom-ai-annotator) <sub>2026-09-14</sub> · [TabWorks](https://github.com/zxpzdtom/tabworks) <sub>2026-09-13</sub> · [MockKit](https://github.com/zxpzdtom/MockKit) <sub>2026-09-10</sub>
+**Recently updated:** [TabWeave](https://github.com/zxpzdtom/tabweave) <sub>2026-12-27</sub> · [DOM AI Annotator](https://github.com/zxpzdtom/dom-ai-annotator) <sub>2026-09-14</sub> · [TabWorks](https://github.com/zxpzdtom/tabworks) <sub>2026-09-13</sub> · [MockKit](https://github.com/zxpzdtom/MockKit) <sub>2026-09-10</sub>
 
 <sub>Refreshed from GitHub every six hours.</sub>
 <!-- SHIP_LOG:END -->
